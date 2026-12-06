@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+experiments/history.csv
+experiments/events/
+dask-worker-space/
+.omc/
