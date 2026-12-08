@@ -1,0 +1,78 @@
+{
+  "description": "Sequential reference results for Monte Carlo (Role 3). Use the same seed AND chunk_size.",
+  "seed": 42,
+  "params": "problems/montecarlo_params.json (the default set)",
+  "assets": [
+    "Equities",
+    "Bonds",
+    "Gold",
+    "Real estate"
+  ],
+  "initial_value": 1000000.0,
+  "horizon": 1.0,
+  "expected_return_analytic": 0.059417333694246025,
+  "numpy_version": "2.5.3",
+  "compare_with": "same seed and chunk_size -> every statistic pytest.approx(rel=1e-9); VaR/CVaR are positive loss fractions of initial_value",
+  "cases": [
+    {
+      "n_sims": 100000,
+      "chunk_size": 10000,
+      "n_chunks": 10,
+      "mean": 0.059299237429224314,
+      "std": 0.11893610557078275,
+      "p_loss": 0.32881,
+      "var95": 0.11925050247277155,
+      "cvar99": 0.20502771724966243
+    },
+    {
+      "n_sims": 1000000,
+      "chunk_size": 10000,
+      "n_chunks": 100,
+      "mean": 0.05932980638838776,
+      "std": 0.11922397609393365,
+      "p_loss": 0.328497,
+      "var95": 0.11949951470207905,
+      "cvar99": 0.20589816863020696
+    },
+    {
+      "n_sims": 10000000,
+      "chunk_size": 10000,
+      "n_chunks": 1000,
+      "mean": 0.059420757462069415,
+      "std": 0.11921631246503234,
+      "p_loss": 0.3278244,
+      "var95": 0.11958893010491436,
+      "cvar99": 0.20552149005795625
+    },
+    {
+      "n_sims": 100000,
+      "chunk_size": 50000,
+      "n_chunks": 2,
+      "mean": 0.059342842590122916,
+      "std": 0.11878622792598079,
+      "p_loss": 0.32671,
+      "var95": 0.11999327079771895,
+      "cvar99": 0.204600874803326
+    },
+    {
+      "n_sims": 1000000,
+      "chunk_size": 50000,
+      "n_chunks": 20,
+      "mean": 0.05945430016227797,
+      "std": 0.11923282847643817,
+      "p_loss": 0.327979,
+      "var95": 0.11970516541039569,
+      "cvar99": 0.205259744384491
+    },
+    {
+      "n_sims": 10000000,
+      "chunk_size": 50000,
+      "n_chunks": 200,
+      "mean": 0.05939439283025609,
+      "std": 0.11921547777783796,
+      "p_loss": 0.3280297,
+      "var95": 0.11956948934024982,
+      "cvar99": 0.20576010085919544
+    }
+  ]
+}
