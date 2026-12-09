@@ -1,17 +1,3 @@
-"""Dask study (Role 5). Run from the project root:
-
-    python experiments/dask_study.py                    # K-Means and Monte Carlo
-    python experiments/dask_study.py --problem kmeans --n 1000000 --max-iter 20
-    python experiments/dask_study.py --small            # quick test
-
-For every chunk size (100, 1000, 10000, 50000) it runs Dask and multi-core with the same
-settings and writes experiments/dask_study.csv for Role 9:
-    chunk size vs total time, task creation time and peak RAM, and Dask overhead vs multi-core.
-
-overhead_est = total_time - compute_time / workers   (same formula as Role 9's chart)
-
-K-Means is capped with --max-iter, because 10,000 tiny chunks x 100 iterations takes very long.
-"""
 import argparse
 import csv
 import os

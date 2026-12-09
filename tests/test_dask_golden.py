@@ -1,8 +1,3 @@
-"""Dask engine vs the golden files from Roles 2 and 3.
-
-Big cases (1M K-Means points, 10M simulations) are slow; they only run when you set
-GOLDEN_FULL=1:   $env:GOLDEN_FULL=1; python -m pytest tests/test_dask_golden.py -v
-"""
 import json
 import os
 from pathlib import Path

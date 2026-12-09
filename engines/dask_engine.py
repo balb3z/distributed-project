@@ -1,30 +1,3 @@
-"""Dask engine (Role 5): runs the problem on a Dask LocalCluster.
-
-It follows the same loop as the sequential engine, but process_chunk runs on Dask workers.
-
-K-Means: the chunks are sent to the workers ONCE (client.scatter), then every
-         iteration only the centers are sent with each task.
-Monte Carlo: a chunk is only a seed, so it is sent together with the task.
-
-dynamic: Dask chooses the worker for every task (this is Dask's default).
-static : chunk i is pinned to worker number i % n_workers before the run starts, and
-         Dask work stealing is switched off so tasks really stay on their worker.
-         (The pin is "loose": only if the worker is dead the task may go to another one.)
-
-If a worker dies, the K-Means chunks that were only on that worker are lost. The
-engine sends them again from the main process and runs the task again.
-
-Extra options in config.params (all optional):
-    dask_allowed_failures      how many times Dask may lose a worker while a task runs (3)
-    dask_max_retries           how many times the engine runs one chunk again (3)
-
-For other roles:
-    current_client() / current_cluster()  the running Dask client and cluster (None if no run)
-    worker_names(client)                  names of the workers, e.g. [0, 1, 2]
-    result.dask_info                      dict with startup, scatter and task creation times
-
-Run it only from a script that has  if __name__ == "__main__":  (Dask starts new processes).
-"""
 import logging
 import shutil
 import tempfile
