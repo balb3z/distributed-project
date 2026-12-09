@@ -1,0 +1,7 @@
+numpy>=1.26
+psutil>=5.9
+matplotlib>=3.8
+dask[distributed]>=2024.1
+# only to check results / run the test-suite
+scikit-learn>=1.3
+pytest>=8.0
