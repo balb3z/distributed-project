@@ -1,0 +1,47 @@
+{
+  "problem": "kmeans",
+  "workers": 4,
+  "chunk_size": 50000,
+  "restart": true,
+  "scheduling": "dynamic",
+  "wall_time": 12.017,
+  "error": null,
+  "fault_fired": true,
+  "fault_event": {
+    "stage": "recovered",
+    "worker": "0",
+    "pid": 14352,
+    "t_kill": 1796815690.9027607,
+    "t_detected": 1796815690.9069061,
+    "detect_delay": 0.004145383834838867,
+    "tasks_running": 2,
+    "keys_in_memory": 12,
+    "tasks_failed": 5,
+    "tasks_rescheduled": 7,
+    "restart": true,
+    "workers_alive": 4
+  },
+  "banner_history": [
+    "worker 0 killed, waiting for the scheduler to notice",
+    "worker 0 lost, 7 tasks rescheduled",
+    "worker 0 lost, 7 tasks rescheduled, run finished and result verified"
+  ],
+  "golden": {
+    "ok": true,
+    "detail": "iterations 100 (golden 100), centers match=True, SSE 2554300.452714 (golden 2554300.452714)"
+  },
+  "tasks": {
+    "ok": true,
+    "tasks": 2020,
+    "done": 2015,
+    "failed": 5,
+    "retried": 5,
+    "counted_twice": 0,
+    "failed_without_retry": 0
+  },
+  "iterations": 101,
+  "total_time": 11.921,
+  "min_workers_alive": 3,
+  "detected": true,
+  "passed": true
+}

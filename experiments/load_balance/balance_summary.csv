@@ -1,0 +1,16 @@
+case,title,scheduling,order,rep,workers,chunks,total_time,makespan,imbalance,mean_busy,max_busy,idle_at_end_mean,utilization,busy_w0,busy_w1,busy_w2,busy_w3
+before_static,"BEFORE: static round-robin, natural order",static,none,0,4,64,9.3764,7.4727,0.3129,5.0958,7.4169,2.3293,0.6819,2.7665,4.3337,7.4169,5.8663
+before_static,"BEFORE: static round-robin, natural order",static,none,1,4,64,9.2987,7.4836,0.3133,5.101,7.4284,2.3345,0.6816,2.7627,4.3356,7.4284,5.8774
+before_static,"BEFORE: static round-robin, natural order",static,none,2,4,64,9.3417,7.48,0.3136,5.0875,7.4122,2.3365,0.6801,2.7669,4.3059,7.4122,5.8648
+dynamic_natural,"Dask default: dynamic, natural order",dynamic,none,0,4,64,7.9044,6.0644,0.1571,5.0943,6.0435,0.9187,0.84,4.4982,5.35,6.0435,4.4856
+dynamic_natural,"Dask default: dynamic, natural order",dynamic,none,1,4,64,7.9089,6.0636,0.1554,5.105,6.0443,0.9185,0.8419,6.0443,5.3651,4.5018,4.5087
+dynamic_natural,"Dask default: dynamic, natural order",dynamic,none,2,4,64,7.8536,6.0595,0.1551,5.0917,6.0267,0.9222,0.8403,4.4935,4.484,5.3629,6.0267
+static_sorted,"static, largest first",static,lpt,0,4,64,7.7304,5.9216,0.1326,5.0886,5.8666,0.7732,0.8593,5.8653,5.8666,4.3165,4.3062
+static_sorted,"static, largest first",static,lpt,1,4,64,7.7203,5.8978,0.1328,5.0887,5.8682,0.7421,0.8628,5.8682,5.8587,4.3126,4.3152
+static_sorted,"static, largest first",static,lpt,2,4,64,7.7426,5.9732,0.133,5.0968,5.8786,0.7982,0.8533,5.8726,5.8786,4.3078,4.3283
+after_lpt,AFTER: largest first + dynamic (LPT),dynamic,lpt,0,4,64,7.1192,5.2412,0.017,5.0973,5.1855,0.0847,0.9725,5.0095,5.1754,5.1855,5.0189
+after_lpt,AFTER: largest first + dynamic (LPT),dynamic,lpt,1,4,64,7.1472,5.2095,0.0165,5.0886,5.1739,0.0744,0.9768,5.1739,5.0052,5.1684,5.0068
+after_lpt,AFTER: largest first + dynamic (LPT),dynamic,lpt,2,4,64,7.0941,5.2283,0.0185,5.0947,5.1909,0.0881,0.9745,5.1909,5.0069,5.1778,5.0034
+dynamic_small_chunks,"alternative: dynamic, chunks 4x smaller",dynamic,none,0,4,257,7.2162,5.2757,0.0093,5.1246,5.1728,0.0401,0.9714,5.1728,5.1322,5.102,5.0916
+dynamic_small_chunks,"alternative: dynamic, chunks 4x smaller",dynamic,none,1,4,257,7.2682,5.3077,0.018,5.1239,5.2179,0.0682,0.9654,5.0729,5.116,5.0887,5.2179
+dynamic_small_chunks,"alternative: dynamic, chunks 4x smaller",dynamic,none,2,4,257,7.2754,5.3108,0.0024,5.1241,5.1364,0.0527,0.9648,5.1315,5.0951,5.1364,5.1334

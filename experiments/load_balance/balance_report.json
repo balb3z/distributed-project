@@ -1,0 +1,102 @@
+{
+  "workers": 4,
+  "reps": 3,
+  "params": {
+    "n_sims": 2000000,
+    "skew_heavy_fraction": 0.1,
+    "skew_ratio": 10,
+    "skew_sleep_per_1k": 0.01
+  },
+  "chunk_size": 31250,
+  "average": {
+    "before_static": {
+      "makespan": 7.4788,
+      "imbalance": 0.3133,
+      "idle_at_end_mean": 2.3334,
+      "utilization": 0.6812
+    },
+    "dynamic_natural": {
+      "makespan": 6.0625,
+      "imbalance": 0.1559,
+      "idle_at_end_mean": 0.9198,
+      "utilization": 0.8407
+    },
+    "static_sorted": {
+      "makespan": 5.9309,
+      "imbalance": 0.1328,
+      "idle_at_end_mean": 0.7712,
+      "utilization": 0.8585
+    },
+    "after_lpt": {
+      "makespan": 5.2263,
+      "imbalance": 0.0173,
+      "idle_at_end_mean": 0.0824,
+      "utilization": 0.9746
+    },
+    "dynamic_small_chunks": {
+      "makespan": 5.2981,
+      "imbalance": 0.0099,
+      "idle_at_end_mean": 0.0537,
+      "utilization": 0.9672
+    }
+  },
+  "plans": {
+    "before_static": {
+      "chunks": 64,
+      "biggest_chunk": 169492,
+      "predicted_imbalance_round_robin": 0.3139548445078655,
+      "predicted_imbalance_lpt": 0.016665552220959185
+    },
+    "dynamic_natural": {
+      "chunks": 64,
+      "biggest_chunk": 169492,
+      "predicted_imbalance_round_robin": 0.3139548445078655,
+      "predicted_imbalance_lpt": 0.016665552220959185
+    },
+    "static_sorted": {
+      "chunks": 64,
+      "biggest_chunk": 169492,
+      "predicted_imbalance_round_robin": 0.1323526604670372,
+      "predicted_imbalance_lpt": 0.016665552220959185
+    },
+    "after_lpt": {
+      "chunks": 64,
+      "biggest_chunk": 169492,
+      "predicted_imbalance_round_robin": 0.1323526604670372,
+      "predicted_imbalance_lpt": 0.016665552220959185
+    },
+    "dynamic_small_chunks": {
+      "chunks": 257,
+      "biggest_chunk": 40733,
+      "predicted_imbalance_round_robin": 0.09742567751741517,
+      "predicted_imbalance_lpt": 0.002037838733306588
+    }
+  },
+  "correctness": {
+    "before_static": {
+      "identical_to_sequential": true,
+      "differs": [],
+      "var95": 0.11927641541039506
+    },
+    "dynamic_natural": {
+      "identical_to_sequential": true,
+      "differs": [],
+      "var95": 0.11927641541039506
+    },
+    "static_sorted": {
+      "identical_to_sequential": true,
+      "differs": [],
+      "var95": 0.11935480191358927
+    },
+    "after_lpt": {
+      "identical_to_sequential": true,
+      "differs": [],
+      "var95": 0.11935480191358927
+    },
+    "dynamic_small_chunks": {
+      "identical_to_sequential": true,
+      "differs": [],
+      "var95": 0.11949715090773616
+    }
+  }
+}

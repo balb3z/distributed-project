@@ -1,0 +1,47 @@
+{
+  "problem": "montecarlo",
+  "workers": 4,
+  "chunk_size": 10000,
+  "restart": true,
+  "scheduling": "dynamic",
+  "wall_time": 5.847,
+  "error": null,
+  "fault_fired": true,
+  "fault_event": {
+    "stage": "recovered",
+    "worker": "1",
+    "pid": 14280,
+    "t_kill": 1796815716.6333492,
+    "t_detected": 1796815716.6413476,
+    "detect_delay": 0.007998466491699219,
+    "tasks_running": 1,
+    "keys_in_memory": 101,
+    "tasks_failed": 10,
+    "tasks_rescheduled": 11,
+    "restart": true,
+    "workers_alive": 4
+  },
+  "banner_history": [
+    "worker 1 killed, waiting for the scheduler to notice",
+    "worker 1 lost, 11 tasks rescheduled",
+    "worker 1 lost, 11 tasks rescheduled, run finished and result verified"
+  ],
+  "golden": {
+    "ok": true,
+    "detail": "mean/std/p_loss/VaR95/CVaR99 identical to golden"
+  },
+  "tasks": {
+    "ok": true,
+    "tasks": 1000,
+    "done": 990,
+    "failed": 10,
+    "retried": 10,
+    "counted_twice": 0,
+    "failed_without_retry": 0
+  },
+  "iterations": 1,
+  "total_time": 5.777,
+  "min_workers_alive": 3,
+  "detected": true,
+  "passed": true
+}
