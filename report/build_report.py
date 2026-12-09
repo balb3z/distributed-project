@@ -311,7 +311,7 @@ def build():
             ["3 Monte Carlo", "montecarlo_problem.py, seeds per chunk, golden file, accuracy study, analytic check", "youssef ahmed"],
             ["4 Multi-core engine", "multicore_engine.py (Pool, shared memory, static / dynamic)", "kenzysherif"],
             ["5 Dask engine", "dask_engine.py, chunk-size study", "mernaammar3"],
-            ["6 Fault tolerance &amp; load balancing", "fault_demo.py, load_balancer.py", "habibamamdouh8-cmd (upload)"],
+            ["6 Fault tolerance &amp; load balancing", "fault_demo.py, load_balancer.py", "habibamamdouh8-cmd, reemmohh"],
             ["7 Monitoring", "monitor.py, machine_info.py", "farah"],
             ["8 GUI", "gui/ (3 screens, engine process, charts, PDF export)", "reemmohh, habibamamdouh8-cmd"],
             ["9 Results engine", "charts.py (charts, overhead estimate, tables), this report's results", "abdullahkat"]]
